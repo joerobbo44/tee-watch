@@ -113,6 +113,7 @@
       "20:26"
     ],
     "2026-12-12": [
+      "12:26",
       "13:14",
       "13:22",
       "13:30",
@@ -233,7 +234,9 @@
       "20:26"
     ]
   },
-  "pending": [],
+  "pending": [
+    "\u26f3 Wynyard tee time free\n\nSat 12 Dec: 12:26\n\nBook: https://www.e-s-p.com/elitelive/?clubid=833&"
+  ],
   "fail_count": 0,
   "fail_alerted": false
 }
