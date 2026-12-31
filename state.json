@@ -2,6 +2,7 @@
   "seen": {
     "2027-01-02": [
       "10:18",
+      "12:34",
       "12:50",
       "13:30",
       "13:38",
@@ -230,7 +231,9 @@
       "20:26"
     ]
   },
-  "pending": [],
+  "pending": [
+    "\u26f3 Wynyard tee time free\n\nSat 02 Jan: 12:34\n\nBook: https://www.e-s-p.com/elitelive/?clubid=833&"
+  ],
   "fail_count": 0,
   "fail_alerted": false
 }
